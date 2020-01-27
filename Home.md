@@ -6,3 +6,4 @@ Welcome to the DiceWars wiki!
 - [Architecture and Technologies](https://github.com/hxie3/dice-wars/wiki/Architecture-and-Technologies)
 - [Wireframe](https://github.com/hxie3/dice-wars/wiki/Wireframe)
 - [Implementation Timeline](https://github.com/hxie3/dice-wars/wiki/Implementation-Timeline)
+- [Bonus Features](https://github.com/hxie3/dice-wars/wiki/Bonus-Features)
