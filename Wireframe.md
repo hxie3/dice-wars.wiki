@@ -1,0 +1,1 @@
+![Wireframe](https://github.com/hxie3/YooToob/blob/master/app/assets/images/upload.png)
