@@ -1,1 +1,1 @@
-![Wireframe](https://github.com/hxie3/YooToob/blob/master/app/assets/images/upload.png)
+![Wireframe](https://github.com/hxie3/dice-wars/blob/master/wireframe.png)
